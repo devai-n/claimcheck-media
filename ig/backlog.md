@@ -83,3 +83,6 @@ Decided with Ali on 1 Jan 2027: 3 old Reels a day at 11:00, 17:30 and 21:30 Oslo
 | 2027-01-02 | 13:00 | A77 | c1f64458-8eeb-4e68-98cc-b07b0a0e9d1d | scheduled (Ali OK 1 Jan 23:44) |
 | 2027-01-02 | 16:00 | C85 | 61a38851-7fcb-43a8-a38e-479927f06160 | scheduled (Ali OK 1 Jan 23:44) |
 | 2027-01-02 | 19:00 | A76 | 7ec71685-61f4-4fe8-bad1-a0eee270c87e | scheduled (Ali OK 1 Jan 23:44) |
+| 2027-01-03 | 13:00 | C86 | 63bf8d60-76b2-409f-bf3f-4a06b02735d4 | scheduled (Ali OK 2 Jan 13:40) |
+| 2027-01-03 | 16:00 | A78 | 33b11353-7a19-4f97-b9e8-80e90fb61c22 | scheduled (Ali OK 2 Jan 13:40) |
+| 2027-01-03 | 19:00 | A79 | 8b469dd0-baec-4698-b4be-954f650c0365 | scheduled (Ali OK 2 Jan 13:40) |
